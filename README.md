@@ -1,6 +1,6 @@
 # localingest
 
-`localingest` walks a local folder, concatenates the contents of source/text files, and copies the result to your system clipboard. It is useful for quickly sharing the full contents of a project or directory while respecting file-type and exclusion rules.
+`localingest` walks a local folder, concatenates the contents of source/text files, and copies the result to your system clipboard. It is useful for quickly copy/pasting your code to a Large Language Model from any provider.
 
 ## Prerequisites
 
@@ -70,6 +70,8 @@ On success the program prints `"Folder content copied to clipboard!"` and your c
 ```
 === path/to/file.go ===
 <file contents>
-```
 
-Paste anywhere (chat, email, editor) to share the combined snapshot.
+=== path/to/other_file.go ===
+<file contents>
+
+```
